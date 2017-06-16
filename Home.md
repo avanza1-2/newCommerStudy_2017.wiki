@@ -46,7 +46,12 @@
   最終的に参考サイト(https://webkaru.net/php/windows-apache-php-confirmation/) にあるように、インストールの順番により<br>
 　ほとんど自動で設定が行われることがわかり、必要な設定を参考にし、操作を進め解決
 ## ④mysqlとの連携
-
+### phpとmysqlの連携確認
+・③で実行したphpinfoの結果から連携を確認
+　phpとmysqlは連携されていた場合、phpinfoにmysqlライブラリが表示される
+　連携されていない場合は、php.iniを編集して連携させる
+### phpmyadminのダウンロード
+・/var/www上に
 ## ⑤自分のアカウントに新規リポジトリを構築して、③で作成した<br>　index.phpをmasterに登録する
 ## ⑥ブランチを切って、index.phpの中身を編集
 ## ⑦Pullrequestを出して、変更内容を確認しマージする
